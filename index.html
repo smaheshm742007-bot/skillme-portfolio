@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <nav>
+            <h2>My Portfolio</h2>
+
+            <!-- Hamburger Menu Button -->
+            <button class="menu-toggle" id="menu-toggle">
+                ☰
+            </button>
+
+            <!-- Navigation Links -->
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home">
+            <h1>Hello, I'm Mahesh</h1>
+            <p>Welcome to my personal portfolio website.</p>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                I am Mahesh, a third-year Computer Science
+                Engineering student. I have learned HTML,
+                CSS and JavaScript. I am interested in
+                becoming a Full Stack Developer.
+            </p>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+            <!-- Project Filter Buttons -->
+<div class="project-filters">
+
+    <button class="filter-btn active" data-category="all">
+        All
+    </button>
+
+    <button class="filter-btn" data-category="html">
+        HTML
+    </button>
+
+    <button class="filter-btn" data-category="css">
+        CSS
+    </button>
+
+    <button class="filter-btn" data-category="javascript">
+        JavaScript
+    </button>
+
+</div>
+
+            <!-- JavaScript will add project cards here -->
+            <div class="project-container" id="project-container">
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <p>
+                If you have any questions or opportunities,
+                feel free to contact me.
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:abc123@gmail.com">
+                    abc123@gmail.com
+                </a>
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>
+            &copy; 2026 Mahesh. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
