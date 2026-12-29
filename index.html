@@ -17,6 +17,8 @@
     <header>
         <nav>
             <h2>My Portfolio</h2>
+            
+            <button id="theme-toggle">🌙 Dark Mode</button>
 
             <!-- Hamburger Menu Button -->
             <button class="menu-toggle" id="menu-toggle">
@@ -28,6 +30,7 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#github-repos">GitHub Repos</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -56,31 +59,25 @@
         <!-- Projects Section -->
         <section id="projects">
             <h2>My Projects</h2>
-            <!-- Project Filter Buttons -->
-<div class="project-filters">
 
-    <button class="filter-btn active" data-category="all">
-        All
-    </button>
-
-    <button class="filter-btn" data-category="html">
-        HTML
-    </button>
-
-    <button class="filter-btn" data-category="css">
-        CSS
-    </button>
-
-    <button class="filter-btn" data-category="javascript">
-        JavaScript
-    </button>
-
-</div>
-
-            <!-- JavaScript will add project cards here -->
-            <div class="project-container" id="project-container">
+            <div class="project-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="html">HTML</button>
+                <button class="filter-btn" data-category="css">CSS</button>
+                <button class="filter-btn" data-category="javascript">JavaScript</button>
             </div>
 
+            <div class="project-container" id="project-container">
+            </div>
+        </section>
+
+        <!-- Week 3: GitHub Repositories Section -->
+        <section id="github-repos">
+            <h2>My GitHub Repositories</h2>
+
+            <div id="repo-container">
+                <p>Loading repositories...</p>
+            </div>
         </section>
 
         <!-- Contact Section -->
