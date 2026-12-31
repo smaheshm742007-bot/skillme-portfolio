@@ -251,6 +251,7 @@ section h2 {
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
     margin-top: 25px;
+    align-items: stretch;
 }
 
 .repo-card {
@@ -260,6 +261,10 @@ section h2 {
     border-radius: 10px;
     text-align: left;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
 }
 
 .repo-card h3 {
@@ -269,18 +274,20 @@ section h2 {
 
 .repo-card p {
     margin-bottom: 12px;
+    flex-grow: 1;
 }
 
 .repo-card a {
     color: #2563eb;
     text-decoration: none;
     font-weight: bold;
+    margin-top: auto;
+    display: inline-block;
 }
 
 .repo-card a:hover {
     text-decoration: underline;
 }
-
 
 /* =================================
    12. CONTACT SECTION
