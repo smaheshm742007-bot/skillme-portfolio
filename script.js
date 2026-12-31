@@ -1,3 +1,4 @@
+
 // STEP 1: Hamburger Menu
 
 const menuToggle = document.getElementById("menu-toggle");
@@ -16,10 +17,10 @@ const projects = [
 
     {
         title: "Study Planner",
-        description: "A web application to organize and manage daily study tasks.",
+        description: "A web application to organize and manage daily study tasks using PostgreSQL.",
         image: "image/study planner.jpg",
         category: "javascript",
-        link: "https://github.com/smaheshm742007-bot/my-study-planner"
+        link: "https://github.com/smaheshm742007-bot/study-planner"
     },
 
     {
@@ -156,7 +157,12 @@ if (repoContainer) {
 
             repoContainer.innerHTML = "";
 
-            repositories.slice(0, 5).forEach(function (repo) {
+            if (repositories.length === 0) {
+                repoContainer.innerHTML = "<p>No repositories found.</p>";
+                return;
+            }
+
+            repositories.slice(0, 10).forEach(function (repo) {
 
                 repoContainer.innerHTML += `
                     <div class="repo-card">
